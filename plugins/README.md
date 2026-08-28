@@ -15,6 +15,7 @@ Feel free to give them a shot. Just download the plugin files from the **Release
  - [holonometria](https://github.com/RuliaReader/plugin.holonometria): Read hololive manga [holonometria](https://alt.hololive.tv/holonometria/) online.
  - [Kavita](https://github.com/RuliaReader/plugin.Kavita): Connect to your [Kavita](https://www.kavitareader.com/) server directly from Rulia.
  - [Komga](https://github.com/RuliaReader/plugin.komga): Read comics from your [Komga](https://komga.org/) server.
+ - [Talebook](./talebook): Connect to a self-hosted [Talebook](https://github.com/talebook/talebook) comic library.
  - [Kuaikan Manga](https://github.com/shiluo34/plugin.kuaikan-manga): Read comics directly from [Kuaikan](https://www.kuaikanmanhua.com/).
  - [MangaDex](https://github.com/RuliaReader/plugin.MangaDex): A plugin for [MangaDex](https://mangadex.org).
  - [Zaimanhua](https://github.com/RuliaReader/plugin.ZaiManHua): Zaimanhua Plugin.
